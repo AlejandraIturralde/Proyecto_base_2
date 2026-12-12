@@ -115,9 +115,9 @@ Pentaho no es necesario para ejecutar la aplicación con la base de datos restau
 | Indicador | Valor |
 |---|---|
 | Commits totales | [Completar desde GitHub] |
-| Issues cerrados / PRs fusionados | [Completar] |
+| Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
-| Última actualización | [YYYY-MM-DD] |
+| Última actualización | [2026-12-DD] |
 
 ## Reflexión y Aprendizajes
 
@@ -129,6 +129,4 @@ Pentaho no es necesario para ejecutar la aplicación con la base de datos restau
 
 - **Conceptos clave aplicados de la materia:** Consultas SQL, agregación de datos, conexión mediante JDBC y organización de información para su análisis.
 
-## Validación pendiente
 
-Comprobar la restauración del respaldo y la ejecución completa de la aplicación en otra computadora.
