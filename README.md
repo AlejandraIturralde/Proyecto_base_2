@@ -7,6 +7,8 @@ Aplicación de escritorio desarrollada en Java para consultar y visualizar infor
 ## Equipo de trabajo
 
 - [Alejandra Iturralde](https://github.com/AlejandraIturralde)
+- [Jerissel Sanchez](https://github.com/jerisselsanchez)
+- [Marcos Lopez](https://github.com/Marcuscode-pro)
 
 ## Capturas / Demo
 
