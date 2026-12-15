@@ -117,10 +117,10 @@ Pentaho no es necesario para ejecutar la aplicación con la base de datos restau
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | [Completar desde GitHub] |
+| Commits totales | 9 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
-| Última actualización | [2026-12-DD] |
+| Última actualización | [2026-12-15] |
 
 ## Reflexión y Aprendizajes
 
