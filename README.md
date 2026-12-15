@@ -1,6 +1,6 @@
 # TuroDW — Dashboard de análisis de alquiler de vehículos
 
-Materia: Bases de Datos II | Periodo: [YYYY-N] | Estado: [Completado / En desarrollo]
+Materia: Bases de Datos II | Periodo: [2026-2] | Estado: [Completado]
 
 Aplicación de escritorio desarrollada en Java para consultar y visualizar información de una base de datos PostgreSQL mediante indicadores, gráficos y reportes.
 
@@ -9,6 +9,7 @@ Aplicación de escritorio desarrollada en Java para consultar y visualizar infor
 - [Alejandra Iturralde](https://github.com/AlejandraIturralde)
 - [Jerissel Sanchez](https://github.com/jerisselsanchez)
 - [Marcos Lopez](https://github.com/Marcuscode-pro)
+- [Jeremy Sanchez](https://github.com/Jechez69)
 
 ## Capturas / Demo
 
