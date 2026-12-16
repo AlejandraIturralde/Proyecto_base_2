@@ -1,14 +1,14 @@
 <div align="center">
 
-# 🐾 Pet Home Boarding
+# 📊 TuroDW
 
-### Sistema de alojamiento y cuidado de mascotas
+### Dashboard de análisis de alquiler de vehículos
 
-Una aplicación de escritorio que conecta a propietarios y cuidadores para organizar la estancia de sus mascotas.
+Una aplicación de escritorio para explorar reservas, finanzas, vehículos y usuarios mediante indicadores y reportes.
 
-**`Java` · `Swing` · `PostgreSQL` · `JDBC`**
+**`Java` · `PostgreSQL` · `Maven` · `JFreeChart`**
 
-[Presentación](#presentación) · [Galería](#galería) · [Instalación](#instalación) · [aprendizajes](#aprendizajes)
+[Presentación](#presentación) · [Galería](#galería) · [Instalación](#instalación) · [Aprendizajes](#aprendizajes)
 
 </div>
 
@@ -16,128 +16,48 @@ Una aplicación de escritorio que conecta a propietarios y cuidadores para organ
 
 ## Presentación
 
-Proyecto académico de **Bases de Datos I** para gestionar mascotas, alojamientos, reservas y pagos mediante una aplicación Java conectada a PostgreSQL.
+Proyecto académico de **Bases de Datos II** que conecta una aplicación Java con PostgreSQL para consultar y visualizar información de alquiler de vehículos.
 
-El sistema dispone de tres perfiles de acceso:
-
-| 🐾 Usuario | 🏡 Cuidador | 📊 Administrador |
-|:---:|:---:|:---:|
-| Explora alojamientos y gestiona las reservas de sus mascotas. | Administra alojamientos y atiende las reservas recibidas. | Supervisa la plataforma, los pagos y los reportes. |
+El dashboard organiza el análisis en cinco secciones: resumen general, finanzas, vehículos, usuarios y reportes.
 
 | Materia | Periodo | Estado |
 |:---:|:---:|:---:|
-| Bases de Datos I | 2026-1 | Completado |
+| Bases de Datos II | [Completar] | [Completar] |
 
 ### ¿Qué permite hacer?
 
 | Área | Funcionalidad |
 |---|---|
-| 👤 **Cuentas** | Registro, inicio de sesión y recuperación de contraseña. |
-| 🐕 **Mascotas** | Gestión de mascotas e información de cuidado. |
-| 🏡 **Alojamientos** | Consulta de características, precios y cuidadores. |
-| 📅 **Reservas** | Solicitud y seguimiento de las estadías. |
-| 💳 **Pagos** | Registro y seguimiento de pagos. |
-| 🚗 **Transporte** | Gestión del transporte asociado a las reservas. |
-| ⭐ **Reseñas** | Registro de valoraciones de las estadías. |
-| 📊 **Administración** | Indicadores, consultas y reportes en PDF. |
+| 📊 **Resumen general** | Consultar indicadores de reservas, viajes y cancelaciones. |
+| 💰 **Finanzas** | Analizar ingresos, impuestos e importes de anfitriones. |
+| 🚗 **Vehículos** | Explorar inventario, marcas, modelos y vehículos reservados. |
+| 👥 **Usuarios** | Consultar viajeros, anfitriones, recurrencia y calificaciones. |
+| 🔎 **Filtros** | Delimitar la información por tiempo, ubicación, marca y estado. |
+| 📄 **Reportes** | Consultar resúmenes y exportar información a PDF. |
 
 ## Galería
 
 <div align="center">
 
-### Una plataforma, tres experiencias
+### Los datos desde distintas perspectivas
 
-Recorrido por las pantallas del usuario, cuidador y administrador.
+Un recorrido por los paneles de análisis de TuroDW.
 
 *Pulsa sobre cualquier captura para verla en tamaño completo.*
 
 </div>
 
-### 🐾 Experiencia del usuario
-
-<table>
-  <tr>
-    <th width="50%" align="center">01 · Explorar un alojamiento</th>
-    <th width="50%" align="center">02 · Solicitar una reserva</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <br>
-      <a href="screenshots/detalle-alojamiento.png">
-        <img src="screenshots/detalle-alojamiento.png"
-             alt="Detalle de un alojamiento para mascotas"
-             width="420">
-      </a>
-      <br><br>
-      <strong>Conocer antes de reservar</strong>
-      <br>
-      <sub>Características, precio, capacidad y datos del cuidador.</sub>
-      <br><br>
-    </td>
-    <td align="center">
-      <br>
-      <a href="screenshots/crear-reserva.png">
-        <img src="screenshots/crear-reserva.png"
-             alt="Formulario y confirmación de una solicitud de reserva"
-             width="420">
-      </a>
-      <br><br>
-      <strong>Preparar la estancia</strong>
-      <br>
-      <sub>Selección de fechas e instrucciones para el cuidador.</sub>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
-### 📅 Seguimiento de las estadías
-
-<table>
-  <tr>
-    <th width="50%" align="center">03 · Reservas del usuario</th>
-    <th width="50%" align="center">04 · Reservas del cuidador</th>
-  </tr>
-  <tr>
-    <td align="center">
-      <br>
-      <a href="screenshots/reservas-usuario.png">
-        <img src="screenshots/reservas-usuario.png"
-             alt="Seguimiento de reservas desde el perfil de usuario"
-             width="420">
-      </a>
-      <br><br>
-      <strong>Todo sobre la reserva</strong>
-      <br>
-      <sub>Estado de la estadía, pagos y preparación de la estancia.</sub>
-      <br><br>
-    </td>
-    <td align="center">
-      <br>
-      <a href="screenshots/reservas-cuidador.png">
-        <img src="screenshots/reservas-cuidador.png"
-             alt="Gestión de reservas desde el perfil de cuidador"
-             width="420">
-      </a>
-      <br><br>
-      <strong>Organizar el cuidado</strong>
-      <br>
-      <sub>Consulta de reservas, importes y entrega de mascotas.</sub>
-      <br><br>
-    </td>
-  </tr>
-</table>
-
-### 📊 Administración y análisis
+### 📊 Resumen general
 
 <div align="center">
 
-#### 05 · Dashboard general
+#### 01 · Una visión del negocio
 
-Indicadores de ingresos, reservas, cuidadores, alojamientos y usuarios.
+Indicadores de reservas, viajes finalizados, cancelaciones, duración prevista y anticipación promedio.
 
-<a href="screenshots/dashboard-administrador.png">
-  <img src="screenshots/dashboard-administrador.png"
-       alt="Dashboard general del administrador"
+<a href="screenshots/resumen-general.png">
+  <img src="screenshots/resumen-general.png"
+       alt="Resumen general del dashboard TuroDW"
        width="850">
 </a>
 
@@ -145,50 +65,72 @@ Indicadores de ingresos, reservas, cuidadores, alojamientos y usuarios.
 
 <br>
 
+### 💰 Finanzas y vehículos
+
 <table>
   <tr>
-    <th width="50%" align="center">06 · Evolución del negocio</th>
-    <th width="50%" align="center">07 · Distribución de estados</th>
+    <th width="50%" align="center">02 · Análisis financiero</th>
+    <th width="50%" align="center">03 · Inventario y demanda</th>
   </tr>
   <tr>
     <td align="center">
       <br>
-      <a href="screenshots/graficos-ingresos.png">
-        <img src="screenshots/graficos-ingresos.png"
-             alt="Gráficos de ingresos y demanda de reservas"
+      <a href="screenshots/finanzas.png">
+        <img src="screenshots/finanzas.png"
+             alt="Panel de finanzas de TuroDW"
              width="420">
       </a>
       <br><br>
-      <strong>Ingresos y demanda</strong>
+      <strong>El valor detrás de cada viaje</strong>
       <br>
-      <sub>Visualización del comportamiento de la plataforma en el tiempo.</sub>
+      <sub>Ingresos, importes de anfitriones, impuestos y promedios por reserva.</sub>
       <br><br>
     </td>
     <td align="center">
       <br>
-      <a href="screenshots/estadisticas-reservas.png">
-        <img src="screenshots/estadisticas-reservas.png"
-             alt="Distribución de estados de reservas y solicitudes"
+      <a href="screenshots/vehiculos.png">
+        <img src="screenshots/vehiculos.png"
+             alt="Panel de análisis de vehículos"
              width="420">
       </a>
       <br><br>
-      <strong>Estado de las operaciones</strong>
+      <strong>Inteligencia sobre ruedas</strong>
       <br>
-      <sub>Distribución de reservas y solicitudes de cuidadores.</sub>
+      <sub>Inventario, vehículos reservados, marcas, modelos y estado de la flota.</sub>
       <br><br>
     </td>
   </tr>
 </table>
 
+### 👥 Usuarios y experiencia
+
 <div align="center">
 
-#### 08 · Reportes administrativos
+#### 04 · Las personas detrás de cada viaje
 
-Consulta por periodo, información detallada y exportación a PDF.
+Indicadores de viajeros, anfitriones, recurrencia, calificaciones, reseñas y reclamos.
 
-<a href="screenshots/reportes-administrativos.png">
-  <img src="screenshots/reportes-administrativos.png"
-       alt="Panel de generación de reportes administrativos"
+<a href="screenshots/usuarios.png">
+  <img src="screenshots/usuarios.png"
+       alt="Panel de usuarios y experiencia"
+       width="850">
+</a>
+
+</div>
+
+<br>
+
+### 📄 Reportes
+
+<div align="center">
+
+#### 05 · De la consulta al reporte
+
+Selección del tipo de reporte, consulta de indicadores y exportación a PDF.
+
+<a href="screenshots/reportes.png">
+  <img src="screenshots/reportes.png"
+       alt="Panel de reportes y exportación a PDF"
        width="850">
 </a>
 
@@ -196,107 +138,113 @@ Consulta por periodo, información detallada y exportación a PDF.
 
 ---
 
+## Filtros de análisis
+
+Las pantallas permiten delimitar la información mediante:
+
+- Periodicidad, año y periodo.
+- Rango de fechas.
+- País, región y ciudad.
+- Marca del vehículo.
+- Estado.
+
+Los botones **Aplicar filtros** y **Restablecer** permiten actualizar la selección y volver a la configuración inicial.
+
 ## Tecnologías
 
 | Tecnología | Uso en el proyecto |
 |---|---|
-| **Java** | Lógica de la aplicación. |
-| **Swing y AWT** | Interfaz gráfica de escritorio. |
-| **PostgreSQL** | Almacenamiento y gestión de información. |
+| **Java 21** | Lógica de la aplicación. |
+| **Swing** | Interfaz gráfica de escritorio. |
+| **FlatLaf** | Apariencia visual de los componentes. |
+| **PostgreSQL** | Almacenamiento y consulta de información. |
 | **JDBC** | Conexión entre Java y PostgreSQL. |
-| **PL/pgSQL** | Funciones y triggers de la base de datos. |
-| **IntelliJ IDEA** | Entorno de desarrollo. |
+| **JFreeChart** | Visualización de gráficos. |
+| **OpenPDF** | Generación de archivos PDF. |
+| **Maven** | Gestión de dependencias y compilación. |
 | **Git y GitHub** | Control de versiones y publicación del código. |
 
 ## Instalación
 
 ### Requisitos
 
-- JDK configurado en el entorno de desarrollo. La configuración local revisada utiliza OpenJDK 26.
-- PostgreSQL 18.
-- pgAdmin o las herramientas de línea de comandos de PostgreSQL.
-- IntelliJ IDEA u otro entorno compatible con Java.
-- Controlador JDBC `postgresql-42.7.13.jar`.
-- Archivo `database/hotel_mascotas.sql`.
+- JDK 21.
+- IntelliJ IDEA u otro entorno compatible con Maven.
+- PostgreSQL y pgAdmin.
+- Respaldo `database/turo_final.backup`.
 
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/AlejandraIturralde/proyecto_base_1.git
-cd proyecto_base_1
+git clone https://github.com/AlejandraIturralde/Proyecto_base_2.git
+cd Proyecto_base_2
 ```
 
-### 2. Preparar la base de datos
+### 2. Restaurar la base de datos
 
-El archivo `database/hotel_mascotas.sql` contiene la estructura de la base de datos: tablas, funciones, secuencias, restricciones y triggers.
+1. Abrir pgAdmin y conectarse al servidor PostgreSQL.
+2. Hacer clic derecho en **Databases → Create → Database**.
+3. Crear una base vacía llamada `turo_final`.
+4. Hacer clic derecho sobre la base y seleccionar **Restore**.
+5. Seleccionar `database/turo_final.backup`.
+6. Elegir el formato **Custom**, si la ventana solicita el formato.
+7. Ejecutar la restauración y revisar que termine sin errores.
 
-**El respaldo no incluye registros.** Para recorrer las funcionalidades será necesario registrar o preparar la información inicial requerida por el sistema.
-
-Desde CMD, con las herramientas de PostgreSQL disponibles:
-
-```cmd
-createdb -U postgres hotel_mascotas
-psql -U postgres -d hotel_mascotas -v ON_ERROR_STOP=1 -f "database\hotel_mascotas.sql"
-```
-
-La base de destino debe estar vacía.
+El archivo `.backup` es un respaldo de PostgreSQL. Debe conservar su extensión.
 
 ### 3. Configurar la conexión
 
-Abrir `src/conexion/ConexionBD.java` y ajustar la URL, el usuario y la contraseña según el entorno local.
+Abrir `src/Conexion.java` y ajustar:
 
-Ejemplo de URL:
+- Servidor y puerto de PostgreSQL.
+- Nombre de la base restaurada.
+- Usuario local.
+- Contraseña local.
+
+Ejemplo de URL JDBC:
 
 ```text
-jdbc:postgresql://localhost:5432/hotel_mascotas
+jdbc:postgresql://localhost:5432/turo_final
 ```
 
-### 4. Configurar y ejecutar Java
+### 4. Abrir y ejecutar la aplicación
 
-1. Abrir el proyecto en IntelliJ IDEA.
-2. Seleccionar el JDK.
-3. Marcar `src` como carpeta de código fuente.
-4. Agregar `postgresql-42.7.13.jar` como dependencia del módulo.
-5. Si la dependencia apunta a una ruta de otra computadora, seleccionar la ubicación local del archivo.
-6. Ejecutar `src/principal/Main.java`.
+1. Abrir el proyecto en IntelliJ IDEA seleccionando `pom.xml`.
+2. Configurar el JDK 21.
+3. Esperar a que Maven descargue las dependencias.
+4. Conservar la carpeta `resources`, que contiene las imágenes.
+5. Ejecutar `src/Main.java`.
+
+Pentaho no es necesario para ejecutar la aplicación con la base de datos preparada.
 
 ## Uso
 
-### Usuario
-
-- Registrar una cuenta e iniciar sesión.
-- Registrar las mascotas.
-- Explorar los alojamientos y consultar sus características.
-- Solicitar una reserva.
-- Consultar el estado de la reserva y registrar los pagos correspondientes.
-
-### Cuidador
-
-- Administrar sus alojamientos.
-- Atender las solicitudes recibidas.
-- Consultar las reservas y la información de cuidado.
-- Gestionar el seguimiento de las estadías.
-
-### Administrador
-
-- Consultar los indicadores generales.
-- Revisar solicitudes y pagos.
-- Supervisar usuarios, cuidadores y alojamientos.
-- Generar reportes administrativos.
+1. Abrir **Resumen general** para consultar los indicadores principales.
+2. Seleccionar los filtros de análisis y pulsar **Aplicar filtros**.
+3. Explorar los paneles **Finanzas**, **Vehículos** y **Usuarios**.
+4. Utilizar **Restablecer** para limpiar la selección.
+5. Entrar a **Reportes**, seleccionar el tipo y pulsar **Exportar PDF**.
 
 ## Organización del proyecto
 
 | Carpeta o archivo | Responsabilidad |
 |---|---|
-| `src/conexion/` | Conexión con PostgreSQL. |
-| `src/dao/` | Acceso a datos y servicio de correo. |
-| `src/modelo/` | Clases del modelo. |
-| `src/principal/` | Punto de entrada de la aplicación. |
-| `src/sesion/` | Gestión de la sesión. |
-| `src/vista/` | Pantallas y generación de PDF. |
-| `src/imagenes/` | Recursos gráficos. |
-| `database/hotel_mascotas.sql` | Estructura de la base de datos. |
+| `src/Main.java` | Inicio de la aplicación. |
+| `src/Conexion.java` | Conexión con PostgreSQL. |
+| `src/Consultas.java` | Consultas de datos. |
+| `src/VentanaPrincipal.java` | Ventana principal y navegación. |
+| `src/PanelResumen.java` | Indicadores generales. |
+| `src/PanelFinanzas.java` | Información financiera. |
+| `src/PanelVehiculos.java` | Análisis de vehículos. |
+| `src/PanelUsuarios.java` | Análisis de usuarios. |
+| `src/PanelFiltros.java` | Controles de filtrado. |
+| `src/PanelReportes.java` | Panel de reportes. |
+| `src/Graficos.java` | Construcción de gráficos. |
+| `src/ExportadorPDF.java` | Exportación a PDF. |
+| `resources/` | Recursos gráficos. |
+| `database/turo_final.backup` | Respaldo de PostgreSQL. |
 | `screenshots/` | Capturas de la aplicación. |
+| `pom.xml` | Configuración y dependencias Maven. |
 
 ## Métricas de Progreso
 
@@ -311,27 +259,23 @@ jdbc:postgresql://localhost:5432/hotel_mascotas
 
 ### Habilidades desarrolladas
 
-Aprendí a conectar una aplicación Java con PostgreSQL mediante JDBC y a gestionar información desde una interfaz gráfica. También reforcé el diseño de tablas y las relaciones entre entidades.
+Aprendí a integrar consultas de PostgreSQL con una aplicación Java y a presentar sus resultados mediante indicadores, gráficos y reportes.
 
 ### Qué funcionó bien
 
-Organizar la información en tablas relacionadas permitió conectar usuarios, mascotas, alojamientos y reservas. Las funciones y los triggers ayudaron a aplicar reglas y validar operaciones desde la base de datos.
+Organizar el dashboard en paneles permitió separar los distintos temas de análisis. Los filtros facilitaron explorar la información por fechas, ubicación, marca y estado.
 
 ### Qué se podría mejorar
 
-Mejoraría la separación entre la interfaz gráfica y las consultas SQL. También incorporaría pruebas y datos ficticios iniciales para facilitar la ejecución del sistema en otra computadora.
+Incorporaría pruebas para comprobar los cálculos de los indicadores y los resultados de las consultas. También documentaría con más detalle las definiciones de cada métrica y la configuración inicial.
 
 ### Conceptos aplicados
 
-Modelo relacional, claves primarias y foráneas, restricciones de integridad, consultas SQL, funciones, triggers y transacciones.
-
-### Aprendizaje sobre respaldos
-
-Aprendí a diferenciar un respaldo completo de uno que contiene únicamente la estructura y a preparar una versión sin registros personales para compartir el proyecto.
+Consultas SQL, agregación de datos, conexión mediante JDBC, visualización de información y análisis mediante indicadores.
 
 ## Validación pendiente
 
-Comprobar la restauración del archivo SQL y la ejecución completa en una base de datos vacía.
+Comprobar la restauración del respaldo y la ejecución completa de la aplicación en otra computadora.
 
 ## Equipo de trabajo
 
@@ -341,7 +285,7 @@ Comprobar la restauración del archivo SQL y la ejecución completa en una base 
 
 <div align="center">
 
-### Pet Home Boarding · Portafolio académico
+### TuroDW · Portafolio académico
 
 [Perfil de GitHub](https://github.com/AlejandraIturralde) · [Ver portafolio](https://alejandraiturralde.github.io/)
 
