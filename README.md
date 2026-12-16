@@ -22,7 +22,7 @@ El dashboard organiza el análisis en cinco secciones: resumen general, finanzas
 
 | Materia | Periodo | Estado |
 |:---:|:---:|:---:|
-| Bases de Datos II | [Completar] | [Completar] |
+| Bases de Datos II | 2026-2 | Completado |
 
 ### ¿Qué permite hacer?
 
@@ -250,7 +250,7 @@ Pentaho no es necesario para ejecutar la aplicación con la base de datos prepar
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 17 |
+| Commits totales | 18 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
 | Última actualización | 2026-12-13 |
