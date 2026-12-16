@@ -250,7 +250,7 @@ Pentaho no es necesario para ejecutar la aplicación con la base de datos prepar
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 15 |
+| Commits totales | 17 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
 | Última actualización | 2026-12-13 |
@@ -280,6 +280,9 @@ Comprobar la restauración del respaldo y la ejecución completa de la aplicaci�
 ## Equipo de trabajo
 
 - [Alejandra Iturralde](https://github.com/AlejandraIturralde)
+- [Jerissel Sanchez](https://github.com/jerisselsanchez)
+- [Jeremy Sanchez](https://github.com/Jechez69)
+- [Marcos Lopez](https://github.com/Marcuscode-pro)
 
 ---
 
