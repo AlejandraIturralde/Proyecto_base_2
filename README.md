@@ -13,53 +13,45 @@ Aplicación de escritorio desarrollada en Java para consultar y visualizar infor
 
 ## Capturas / Demo
 
-### Resumen general
+### 📊 Resumen general
 
-Vista principal del dashboard con indicadores de reservas, viajes finalizados, cancelaciones y duración promedio.
+Vista principal con indicadores de reservas, viajes finalizados, cancelaciones y duración promedio.
 
-<p align="center">
-  <a href="docs/screenshots/resumen-general.png">
-    <img src="docs/screenshots/resumen-general.png"
-         alt="Dashboard de resumen general de TuroDW"
-         width="850">
-  </a>
-</p>
+![Resumen general de TuroDW](screenshots/resumen-general.png)
 
-<details>
-<summary><strong>💰 Ver panel de finanzas</strong></summary>
+---
+
+### 💰 Finanzas
 
 Análisis de ingresos, importes de anfitriones, impuestos e ingreso medio por reserva.
 
-![Panel de finanzas](docs/screenshots/finanzas.png)
+![Panel de finanzas](screenshots/finanzas.png)
 
-</details>
+---
 
-<details>
-<summary><strong>🚗 Ver panel de vehículos</strong></summary>
+### 🚗 Vehículos
 
 Indicadores del inventario, vehículos reservados, marcas y modelos.
 
-![Panel de vehículos](docs/screenshots/vehiculos.png)
+![Panel de vehículos](screenshots/vehiculos.png)
 
-</details>
+---
 
-<details>
-<summary><strong>👥 Ver panel de usuarios y experiencia</strong></summary>
+### 👥 Usuarios y experiencia
 
 Información sobre viajeros, anfitriones, recurrencia, calificaciones, reseñas y reclamos.
 
-![Panel de usuarios y experiencia](docs/screenshots/usuarios.png)
+![Panel de usuarios y experiencia](screenshots/usuarios.png)
 
-</details>
+---
 
-<details>
-<summary><strong>📄 Ver panel de reportes</strong></summary>
+### 📄 Reportes
 
-Selección del tipo de reporte, consulta de indicadores y opción de exportación a PDF.
+Selección del tipo de reporte, consulta de indicadores y exportación a PDF.
 
-![Panel de reportes](docs/screenshots/reportes.png)
+![Panel de reportes](screenshots/reportes.png)
 
-</details>
+---
 
 Las pantallas incluyen filtros por periodicidad, año, rango de fechas, ubicación, marca y estado.
 
@@ -165,7 +157,7 @@ Pentaho no es necesario para ejecutar la aplicación con la base de datos restau
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 13 |
+| Commits totales | 14 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
 | Última actualización | 2026-12-15 |
